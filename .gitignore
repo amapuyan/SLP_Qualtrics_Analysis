@@ -2,3 +2,5 @@
 data/*.csv
 data/*.pkl
 data/*.parquet
+
+.venv
